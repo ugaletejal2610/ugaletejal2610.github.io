@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fbff">
+  <meta name="description" content="Explore a multi-module CRM with admin-managed data, role-based member access, document automation, performance management, ticket raising, and Brevo email integration.">
+  <title>CRM Product | Multi-Module Role-Based CRM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Manrope', 'sans-serif'] },
+        colors: { ink: '#0a1228', bluebrand: '#b8924a', skysoft: '#f5f7fa', blue: {50:'#f1f4fa',100:'#e3e8f3',200:'#c9d3ea',300:'#9fb0d4',400:'#6f86b8',500:'#40578f',600:'#1d2f66',700:'#14204a',800:'#0f1938',900:'#0a1228'} },
+        boxShadow: { soft: '0 18px 60px rgba(28, 72, 140, .10)' }
+      }}
+    };
+  </script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+</head>
+<body class="bg-white text-slate-700 antialiased">
+<div class="page-glow" aria-hidden="true"></div>
+<header class="fixed inset-x-0 top-0 z-50 border-b border-blue-100/70 bg-white/90 backdrop-blur-xl">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+    <a href="index.html" class="flex items-center gap-3" aria-label="Tejal Ugale home">
+      <span class="brand-mark">TU</span>
+      <span class="font-display text-base font-extrabold tracking-tight text-ink">Tejal Ugale<span class="text-bluebrand">.</span></span>
+    </a>
+    <button id="menu-toggle" class="rounded-xl border border-slate-200 p-2 text-ink md:hidden" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div id="nav-links" class="nav-links hidden md:flex md:items-center md:gap-6">
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#skills" class="nav-link">Skills</a>
+      <a href="index.html#projects" class="nav-link">Projects</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+      <a href="files/tejal-ugale-resume.pdf" download class="button-primary nav-resume">Download CV <span aria-hidden="true"><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+    </div>
+  </nav>
+</header>
+<main>
+<section id="top" class="crm-hero relative mx-auto max-w-6xl px-5 pb-20 pt-36 md:pb-24 md:pt-44 lg:px-8">
+  <div class="max-w-3xl" data-aos="fade-up">
+    <div class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm"><span class="status-dot"></span> Multi-module · Role-based CRM</div>
+    <p class="mt-7 text-sm font-bold uppercase tracking-[.22em] text-bluebrand">CRM product overview</p>
+    <h1 class="mt-4 font-display text-4xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-5xl lg:text-6xl">One CRM. <span class="gradient-text">Multiple workflows.</span></h1>
+    <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-600">A centralized, role-based CRM platform for managing teams, learning activities, tasks, documentation, performance processes, and support requests. Administrators manage every module from one place, while each member sees exactly the information and features their role allows.</p>
+    <div class="mt-8 flex flex-wrap gap-3"><a href="#modules" class="button-primary">Explore modules <span><i class="fi fi-rr-arrow-small-down"></i></span></a><a href="index.html#contact" class="button-secondary">Discuss this project <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a></div>
+  </div>
+  <div class="crm-highlight-grid mt-12" data-aos="fade-up" data-aos-delay="120">
+    <div class="highlight-card"><span class="highlight-symbol">01</span><h3>Admin-managed data</h3><p>Centralized creation and maintenance of module information.</p></div>
+    <div class="highlight-card"><span class="highlight-symbol">02</span><h3>Role-based access</h3><p>Relevant records and features shown to authorized members.</p></div>
+    <div class="highlight-card"><span class="highlight-symbol">03</span><h3>Document workflows</h3><p>Structured certificate and salary slip preparation.</p></div>
+    <div class="highlight-card"><span class="highlight-symbol">04</span><h3>Email integration</h3><p>Brevo integration for configured email-sending workflows.</p></div>
+  </div>
+</section>
+
+<section id="workflow" class="section-wrap">
+  <div class="section-kicker" data-aos="fade-right">How it works</div>
+  <div class="section-heading-row" data-aos="fade-up"><h2 class="section-title">One controlled workflow, <span class="gradient-text">role-based access.</span></h2><p class="section-intro">Module data is managed centrally and presented to members according to the permissions configured in the CRM.</p></div>
+  <div class="workflow-grid mt-9">
+    <article class="workflow-step" data-aos="fade-up"><span>01</span><div class="workflow-icon"><span><i class="fi fi-rr-user"></i></span></div><h3>Admin creates or manages</h3><p>Authorized administrators enter and maintain information in the relevant modules.</p></article>
+    <article class="workflow-step" data-aos="fade-up" data-aos-delay="80"><span>02</span><div class="workflow-icon"><span><i class="fi fi-rr-database"></i></span></div><h3>CRM organizes records</h3><p>Module information is stored and managed within the application's data workflow.</p></article>
+    <article class="workflow-step" data-aos="fade-up" data-aos-delay="160"><span>03</span><div class="workflow-icon"><span><i class="fi fi-rr-users"></i></span></div><h3>Members access relevant data</h3><p>Respective role members see the information and functionality allowed by their permissions.</p></article>
+  </div>
+</section>
+
+<section id="modules" class="section-wrap">
+  <div class="section-kicker" data-aos="fade-right">Module directory</div>
+  <div class="section-heading-row" data-aos="fade-up"><h2 class="section-title">Everything organized into <span class="gradient-text">dedicated modules.</span></h2><p class="section-intro">Each module supports a defined operational workflow with administrator-managed information and role-based visibility.</p></div>
+  <div class="module-grid mt-9">
+        <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">01</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span></div>
+      <h3>Team Management</h3>
+      <p>Create and manage team records in one place. Administrators maintain team information, while authorized members can access the team details relevant to their role.</p>
+      <div class="module-benefits"><span>Team organization</span><span>Role-based visibility</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">02</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M8 15h.01M12 15h.01M16 15h.01M8 18h.01M12 18h.01"/></svg></span></div>
+      <h3>Lecture Management</h3>
+      <p>Create and maintain lecture information for relevant members. The module helps keep training and learning activities organized within the CRM.</p>
+      <div class="module-benefits"><span>Centralized lecture details</span><span>Organized learning activities</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">03</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 2 2 4-4M13 6h8M3 12l2 2 4-4M13 12h8M3 18l2 2 4-4M13 18h8"/></svg></span></div>
+      <h3>Intern Task Management</h3>
+      <p>Create and manage intern tasks and make the relevant tasks available to the respective intern or team based on the configured workflow.</p>
+      <div class="module-benefits"><span>Task organization</span><span>Clear responsibilities</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">04</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16c.7-2 5.3-2 6 0M14 10h5M14 14h5"/></svg></span></div>
+      <h3>Intern Card</h3>
+      <p>Maintain intern card information through a dedicated module. Authorized members can access the card details made available to them.</p>
+      <div class="module-benefits"><span>Organized intern records</span><span>Convenient access</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">05</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14M3 18V5a2 2 0 0 1 2-2h4a3 3 0 0 1 3 3 3 3 0 0 1 3-3h4a2 2 0 0 1 2 2v13h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span></div>
+      <h3>Notes Management</h3>
+      <p>Create and manage notes or learning resources centrally, making relevant content available to the appropriate role members.</p>
+      <div class="module-benefits"><span>Centralized notes</span><span>Knowledge sharing</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">06</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h6l2 2h10v12H3z"/><path d="M3 11h18l-2 8H5z"/></svg></span></div>
+      <h3>Add Documents</h3>
+      <p>Add and organize documents in the CRM. The system makes relevant document information available to authorized members according to configured permissions.</p>
+      <div class="module-benefits"><span>Organized files</span><span>Controlled access</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">07</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="m8.2 13-1.2 9 5-3 5 3-1.2-9"/></svg></span></div>
+      <h3>Certificate Generation</h3>
+      <p>Prepare standardized certificates using the information maintained in the CRM, supporting consistent formatting and simpler document preparation.</p>
+      <div class="module-benefits"><span>Standardized certificates</span><span>PDF document workflow</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">08</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 10 10-5 10 5-10 5zM6 12v5c4 3 8 3 12 0v-5M22 10v6"/></svg></span></div>
+      <h3>Internship Completion Certificate</h3>
+      <p>Manage internship completion certificate details and prepare completion documentation for the respective intern through the configured workflow.</p>
+      <div class="module-benefits"><span>Completion documentation</span><span>Consistent formats</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">09</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 8h16a2 2 0 0 1 2 2v3h-6a2 2 0 0 1 0-4h6M16 11h.01"/></svg></span></div>
+      <h3>Salary Slip Management</h3>
+      <p>Prepare structured salary slips using available salary information and generate salary slip documents through the configured workflow.</p>
+      <div class="module-benefits"><span>Organized salary records</span><span>PDF documentation</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">10</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/><path d="m16 8 5-5"/></svg></span></div>
+      <h3>KRA Management</h3>
+      <p>Create and manage Key Result Areas, helping define performance expectations and make the relevant KRA information available to the respective members.</p>
+      <div class="module-benefits"><span>Defined expectations</span><span>Structured performance goals</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">11</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 16v-4M13 16V6M18 16V9"/></svg></span></div>
+      <h3>Intern Performance Matrix</h3>
+      <p>Create a performance matrix with defined parameters, evaluate interns, publish the assessment, and let the intern view or download the PDF.</p>
+      <div class="module-benefits"><span>Structured evaluation</span><span>Published assessment records</span></div>
+    </article>
+    <article class="module-card" data-aos="fade-up">
+      <div class="module-card-top"><span class="module-number">12</span><span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4a2 2 0 0 1 0-4V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M13 5v2M13 11v2M13 17v2"/></svg></span></div>
+      <h3>Ticket Raising</h3>
+      <p>Allow permitted members to raise tickets for issues or requests. Tickets are recorded in the CRM and made available to the appropriate authorized roles for management.</p>
+      <div class="module-benefits"><span>Centralized issue records</span><span>Organized support requests</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="email-integration" class="section-wrap">
+  <div class="email-panel" data-aos="zoom-in">
+    <div class="email-panel-icon"><span><i class="fi fi-rr-envelope"></i></span></div>
+    <div class="max-w-3xl">
+      <p class="text-sm font-bold uppercase tracking-[.18em] text-blue-200">Email communication</p>
+      <h2 class="mt-3 font-display text-3xl font-extrabold text-white sm:text-4xl">Brevo Email Integration</h2>
+      <p class="mt-4 leading-7 text-blue-100">Brevo powers the CRM's email delivery. The application prepares each recipient and message, and Brevo sends it — so communication stays consistent and nobody has to send emails by hand.</p>
+      <div class="mt-6 grid gap-3 sm:grid-cols-3">
+        <div class="email-feature"><strong>01</strong><span>Triggered from the application</span></div>
+        <div class="email-feature"><strong>02</strong><span>Prepared recipients and content</span></div>
+        <div class="email-feature"><strong>03</strong><span>One reliable delivery channel</span></div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section id="technology" class="section-wrap">
+  <div class="section-kicker" data-aos="fade-right">Technology stack</div>
+  <h2 class="section-title" data-aos="fade-up">Built with practical <span class="gradient-text">web technologies.</span></h2>
+  <div class="tech-grid mt-8">
+    <div class="tech-card" data-aos="fade-up"><span class="tech-icon"><i class="fi fi-rr-code"></i></span><div><h3>Backend</h3><p>C# and ASP.NET Web Forms</p></div></div>
+    <div class="tech-card" data-aos="fade-up" data-aos-delay="60"><span class="tech-icon"><i class="fi fi-rr-database"></i></span><div><h3>Database</h3><p>Microsoft SQL Server and stored procedures</p></div></div>
+    <div class="tech-card" data-aos="fade-up" data-aos-delay="120"><span class="tech-icon"><i class="fi fi-rr-file-pdf"></i></span><div><h3>PDF workflows</h3><p>Certificate and salary slip document generation</p></div></div>
+    <div class="tech-card" data-aos="fade-up" data-aos-delay="180"><span class="tech-icon"><i class="fi fi-rr-envelope"></i></span><div><h3>Email integration</h3><p>Brevo email-sending integration</p></div></div>
+  </div>
+</section>
+
+<section class="section-wrap">
+  <div class="cta-panel" data-aos="zoom-in">
+    <div class="cta-orb" aria-hidden="true"></div><p class="text-sm font-bold uppercase tracking-[.18em] text-blue-200">Project inquiry</p>
+    <h2 class="mt-3 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">A centralized way to manage everyday workflows.</h2>
+    <p class="mt-4 max-w-xl leading-7 text-blue-100">Curious how it was built? Let's talk about the modules, workflows, and architecture behind it.</p>
+    <a href="index.html#contact" class="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 font-bold text-blue-700 transition hover:-translate-y-0.5 hover:bg-blue-50">Start a conversation <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+  </div>
+</section>
+</main>
+<footer class="border-t border-slate-100 bg-white/80">
+  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-7 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+    <p>© <span id="year">2026</span> Tejal Ugale. Designed and built with care.</p>
+    <div class="flex flex-wrap gap-4">
+      <a href="index.html" class="font-semibold hover:text-blue-700">Portfolio</a>
+      <a href="kalasadan.html" class="font-semibold hover:text-blue-700">Kalasadan</a>
+      <a href="crm.html" class="font-semibold hover:text-blue-700">CRM Product</a>
+      <a href="#top" class="font-semibold text-blue-700 hover:text-blue-900">Back to top <i class="fi fi-rr-arrow-small-up"></i></a>
+    </div>
+  </div>
+</footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

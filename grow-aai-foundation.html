@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fbff">
+  <meta name="description" content="GROW AAI Foundation is a PHP and MySQL NGO website with online Razorpay donations, donation tracking, volunteer applications, 80G and volunteer certificates, and an admin panel.">
+  <title>GROW AAI Foundation | Tejal Ugale Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Manrope', 'sans-serif'] },
+        colors: { ink: '#0a1228', bluebrand: '#b8924a', skysoft: '#f5f7fa', blue: {50:'#f1f4fa',100:'#e3e8f3',200:'#c9d3ea',300:'#9fb0d4',400:'#6f86b8',500:'#40578f',600:'#1d2f66',700:'#14204a',800:'#0f1938',900:'#0a1228'} },
+        boxShadow: { soft: '0 18px 60px rgba(28, 72, 140, .10)' }
+      }}
+    };
+  </script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+</head>
+<body class="bg-white text-slate-700 antialiased">
+<div class="page-glow" aria-hidden="true"></div>
+<header class="fixed inset-x-0 top-0 z-50 border-b border-blue-100/70 bg-white/90 backdrop-blur-xl">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+    <a href="index.html" class="flex items-center gap-3" aria-label="Tejal Ugale home">
+      <span class="brand-mark">TU</span>
+      <span class="font-display text-base font-extrabold tracking-tight text-ink">Tejal Ugale<span class="text-bluebrand">.</span></span>
+    </a>
+    <button id="menu-toggle" class="rounded-xl border border-slate-200 p-2 text-ink md:hidden" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div id="nav-links" class="nav-links hidden md:flex md:items-center md:gap-6">
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#skills" class="nav-link">Skills</a>
+      <a href="index.html#projects" class="nav-link">Projects</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+      <a href="files/tejal-ugale-resume.pdf" download class="button-primary nav-resume">Download CV <span aria-hidden="true"><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+    </div>
+  </nav>
+</header>
+<main>
+<section id="top" class="crm-hero relative mx-auto max-w-6xl px-5 pb-20 pt-36 md:pb-24 md:pt-44 lg:px-8">
+<div class="max-w-3xl" data-aos="fade-up">
+<div class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm"><span class="status-dot"></span> PHP &amp; MySQL NGO platform</div>
+<h1 class="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-6xl">Donations and volunteers, <span class="gradient-text">in one place.</span></h1>
+<p class="mt-6 max-w-2xl text-lg leading-8 text-slate-600">GROW AAI Foundation is an NGO in the Mumbai suburban area, working since 2017 on children's education, health awareness for adolescent girls, and women's self-reliance. Its website takes donations online, signs up volunteers, and gives the team one admin panel for donors, applications, and certificates.</p>
+<div class="mt-8 flex flex-wrap gap-3"><a href="https://projects.itcirclesolutions.com/growaai/" class="button-primary" target="_blank" rel="noreferrer">Visit live site <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a><a href="#features" class="button-secondary">See features <span><i class="fi fi-rr-arrow-small-down"></i></span></a></div>
+</div>
+<div class="crm-highlight-grid mt-12" data-aos="fade-up" data-aos-delay="120">
+<div class="highlight-card"><span class="highlight-symbol"><i class="fi fi-rr-hand-holding-heart"></i></span><h3>Online donations</h3><p>Razorpay, UPI and QR.</p></div>
+<div class="highlight-card"><span class="highlight-symbol"><i class="fi fi-rr-users"></i></span><h3>Volunteers</h3><p>Apply online in minutes.</p></div>
+<div class="highlight-card"><span class="highlight-symbol"><i class="fi fi-rr-diploma"></i></span><h3>Certificates</h3><p>80G and volunteer PDFs.</p></div>
+<div class="highlight-card"><span class="highlight-symbol"><i class="fi fi-rr-dashboard"></i></span><h3>Admin panel</h3><p>Everything in one place.</p></div>
+</div>
+</section>
+<section id="features" class="section-wrap">
+<div class="section-kicker" data-aos="fade-right">What it offers</div>
+<div class="section-heading-row" data-aos="fade-up"><h2 class="section-title">Everything an NGO website <span class="gradient-text">needs.</span></h2><p class="section-intro">Giving, volunteering, and the foundation's day-to-day work are connected, so supporters can act quickly and the team can follow up easily.</p></div>
+<div class="module-grid mt-9">
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-hand-holding-heart"></i></span></div><h3>Online donations</h3><p>Donors choose a cause and an amount, then pay instantly with Razorpay or scan a QR code and submit their payment details.</p><div class="module-benefits"><span>Razorpay</span><span>QR and UPI</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-search"></i></span></div><h3>Donation tracking</h3><p>Donors check the status of their donation at any time with their reference ID or email address.</p><div class="module-benefits"><span>Reference ID</span><span>Self-service</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-diploma"></i></span></div><h3>80G certificates</h3><p>The team issues 80G tax-exemption certificates as PDFs and emails them straight to donors.</p><div class="module-benefits"><span>Tax exemption</span><span>Emailed PDF</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-user-add"></i></span></div><h3>Become a changemaker</h3><p>Volunteers apply online with their personal details and identity documents, then move through call, orientation, and onboarding.</p><div class="module-benefits"><span>Online form</span><span>Document upload</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-badge-check"></i></span></div><h3>Volunteer certificates</h3><p>Volunteers who complete their work receive a generated certificate PDF by email.</p><div class="module-benefits"><span>Auto-generated</span><span>Emailed</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-handshake"></i></span></div><h3>Get involved and CSR</h3><p>Companies, partners, and fundraisers reach the foundation through dedicated enquiry forms, including job enquiries.</p><div class="module-benefits"><span>CSR partners</span><span>Enquiries</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-book-open-cover"></i></span></div><h3>Programs</h3><p>Education and scholarships, women empowerment, digital literacy, health and life skills, tree plantation, and social awareness.</p><div class="module-benefits"><span>Seven programs</span><span>Clear goals</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-picture"></i></span></div><h3>Impact gallery</h3><p>Photo albums from each drive, such as school supplies for 500 students and health awareness in slum areas.</p><div class="module-benefits"><span>Albums</span><span>Lightbox</span></div></article>
+<article class="module-card" data-aos="fade-up"><div class="module-card-top"><span class="module-icon" aria-hidden="true"><i class="fi fi-rr-dashboard"></i></span></div><h3>Admin dashboard</h3><p>The team sees today's summary, manages donations, volunteers, applications, messages, and certificates, and changes site settings.</p><div class="module-benefits"><span>One panel</span><span>Email alerts</span></div></article>
+</div>
+</section>
+<section id="journey" class="section-wrap">
+<div class="section-kicker" data-aos="fade-right">Supporter journey</div>
+<h2 class="section-title" data-aos="fade-up">From first visit to <span class="gradient-text">real impact.</span></h2>
+<div class="workflow-grid mt-9">
+<article class="workflow-step" data-aos="fade-up"><span>01</span><div class="workflow-icon"><i class="fi fi-rr-search"></i></div><h3>Discover</h3><p>Learn about the foundation's programs and see the impact gallery.</p></article>
+<article class="workflow-step" data-aos="fade-up"><span>02</span><div class="workflow-icon"><i class="fi fi-rr-hand-holding-heart"></i></div><h3>Give or join</h3><p>Donate to a cause, or apply to volunteer as a changemaker.</p></article>
+<article class="workflow-step" data-aos="fade-up"><span>03</span><div class="workflow-icon"><i class="fi fi-rr-envelope"></i></div><h3>Get confirmed</h3><p>Receive an email confirmation and track the donation or application.</p></article>
+<article class="workflow-step" data-aos="fade-up"><span>04</span><div class="workflow-icon"><i class="fi fi-rr-diploma"></i></div><h3>Get certified</h3><p>Receive an 80G certificate for the donation, or a volunteer certificate.</p></article>
+</div>
+</section>
+<section id="technology" class="section-wrap">
+<div class="section-kicker" data-aos="fade-right">Technology</div>
+<h2 class="section-title" data-aos="fade-up">Built on a <span class="gradient-text">proven web stack.</span></h2>
+<div class="tech-grid mt-8">
+<div class="tech-card" data-aos="fade-up"><span class="tech-icon"><i class="fi fi-rr-display-code"></i></span><div><h3>Backend</h3><p>PHP</p></div></div>
+<div class="tech-card" data-aos="fade-up"><span class="tech-icon"><i class="fi fi-rr-database"></i></span><div><h3>Database</h3><p>MySQL</p></div></div>
+<div class="tech-card" data-aos="fade-up"><span class="tech-icon"><i class="fi fi-rr-wallet"></i></span><div><h3>Payments</h3><p>Razorpay integration</p></div></div>
+<div class="tech-card" data-aos="fade-up"><span class="tech-icon"><i class="fi fi-rr-file-pdf"></i></span><div><h3>Certificates</h3><p>PDF generation with FPDF, sent by email</p></div></div>
+<div class="tech-card" data-aos="fade-up"><span class="tech-icon"><i class="fi fi-rr-browser"></i></span><div><h3>Interface</h3><p>Tailwind CSS, responsive and mobile-friendly</p></div></div>
+<div class="tech-card" data-aos="fade-up"><span class="tech-icon"><i class="fi fi-rr-shield-check"></i></span><div><h3>Admin security</h3><p>Login with password reset by email</p></div></div>
+</div>
+</section>
+<section class="section-wrap">
+<div class="cta-panel" data-aos="zoom-in">
+<div class="cta-orb" aria-hidden="true"></div><p class="text-sm font-bold">See it live</p>
+<h2 class="mt-3 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">Explore the GROW AAI Foundation website.</h2>
+<p class="mt-4 max-w-xl leading-7 text-blue-100">Open the live site to see the donation and volunteer flow, or get in touch to talk about how it was built.</p>
+<div class="mt-7 flex flex-wrap gap-3"><a href="https://projects.itcirclesolutions.com/growaai/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 bg-white px-5 py-3 font-bold text-blue-700 transition hover:-translate-y-0.5">Visit live site <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a><a href="index.html#contact" class="inline-flex items-center gap-2 border border-white/30 px-5 py-3 font-bold text-white rounded-full">Contact me</a></div>
+</div>
+</section>
+</main>
+<footer class="border-t border-slate-100 bg-white/80">
+  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-7 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+    <p>© <span id="year">2026</span> Tejal Ugale. Designed and built with care.</p>
+    <div class="flex flex-wrap gap-4">
+      <a href="index.html" class="font-semibold hover:text-blue-700">Portfolio</a>
+      <a href="kalasadan.html" class="font-semibold hover:text-blue-700">Kalasadan</a>
+      <a href="grow-aai-foundation.html" class="font-semibold hover:text-blue-700">GROW AAI</a>
+      <a href="crm.html" class="font-semibold hover:text-blue-700">CRM Product</a>
+      <a href="#top" class="font-semibold text-blue-700 hover:text-blue-900">Back to top <i class="fi fi-rr-arrow-small-up"></i></a>
+    </div>
+  </div>
+</footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
