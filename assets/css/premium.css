@@ -49,3 +49,79 @@ footer p,footer a{color:#9fb0d4!important}footer a:hover{color:var(--gold)!impor
 
 /* Contact grid: 4 cards (email, LinkedIn, GitHub, address) -> 2 x 2 on larger screens */
 @media(min-width:768px){.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* =====================================================================
+   RESPONSIVE (portfolio, CRM and Darren & Co pages)
+   Kept at the end of premium.css so it wins over style.css
+   ===================================================================== */
+html,body{max-width:100%}
+img,svg,video{max-width:100%;height:auto}
+h1,h2,h3,p,li{overflow-wrap:break-word}
+.button-primary,.button-secondary{min-height:44px}
+header.fixed{padding-top:env(safe-area-inset-top,0px)}
+footer .flex-wrap{row-gap:10px}
+
+/* Touch devices: no hover lift */
+@media(hover:none){.skill-card:hover,.project-card:hover,.module-card:hover,.contact-card:hover{transform:none}}
+
+/* Tablet portrait: hero in one column so the card never overlaps the text */
+@media(min-width:768px) and (max-width:1023px){
+  .hero-section{grid-template-columns:1fr!important;gap:48px!important}
+  .hero-visual{min-height:440px}
+}
+
+/* Narrow laptops and tablets */
+@media(max-width:1023px){
+  .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  .about-grid{grid-template-columns:1fr;gap:28px}
+}
+
+/* Phones */
+@media(max-width:767px){
+  /* mobile menu: sits right under the header, scrolls if the screen is short */
+  .nav-links{top:calc(100% + 8px);max-height:calc(100vh - 96px);overflow-y:auto}
+  .nav-link{display:flex;align-items:center;min-height:44px}
+  .nav-resume{justify-content:center}
+  /* premium.css forces 88px with !important, so reduce it here */
+  .section-wrap{padding-top:60px!important;padding-bottom:60px!important}
+  .section-kicker::before{width:24px}
+  .hero-section,.crm-hero{padding-bottom:56px}
+  .hero-section{gap:36px}
+  .experience-card{margin-left:10px}
+  /* small tags and chips were 10px: too small to read on a phone */
+  .skill-tags span,.project-tags span,.module-benefits span{font-size:11.5px}
+  .skill-chip{font-size:12px}
+  .email-feature span{font-size:13px}
+  .skill-card p,.project-card p,.module-card p,.workflow-step p,.highlight-card p,.tech-card p{font-size:14px}
+}
+
+/* Small phones */
+@media(max-width:520px){
+  .floating-tag{font-size:11px}
+  .hero-section .mt-8 a,.crm-hero .mt-8 a,#contact .mt-7 a,.cta-panel a.inline-flex{width:100%;justify-content:center}
+  .contact-card{padding:16px}
+  .tech-card{padding:16px}
+  .workflow-step{padding:22px}
+  .email-panel-icon{width:52px;height:52px}
+  footer .flex-wrap{gap:10px 18px}
+}
+
+/* Very small phones (320 to 380px) */
+@media(max-width:380px){
+  h1{font-size:1.9rem!important}
+  .section-title{font-size:27px}
+  .section-wrap{padding-left:16px;padding-right:16px}
+  .hero-visual{min-height:380px}
+  .hero-card{padding:18px}
+  .orbit-one{width:280px;height:280px}
+  .orbit-two{width:230px;height:230px}
+  .cta-panel,.email-panel{padding:26px 18px}
+}
+
+/* Phones turned sideways */
+@media(max-height:500px) and (orientation:landscape){
+  .hero-section,.crm-hero{padding-top:100px}
+  .nav-links{max-height:calc(100vh - 80px)}
+}
