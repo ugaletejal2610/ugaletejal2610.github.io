@@ -1,199 +1,257 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8fbff">
-  <meta name="description" content="Portfolio of Tejal Ugale, a Full Stack Developer (PHP &amp; .NET) at Kumarinfotech building dynamic, database-driven web applications with PHP, MySQL, ASP.NET and SQL Server, including Razorpay payments and Brevo email integrations.">
+  <meta name="description"
+    content="Portfolio of Tejal Ugale, a Full Stack Developer (PHP &amp; .NET) at Kumarinfotech building dynamic, database-driven web applications with PHP, MySQL, ASP.NET and SQL Server, including Razorpay payments and Brevo email integrations.">
   <title>Tejal Ugale | Full Stack Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
-      theme: { extend: {
-        fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Manrope', 'sans-serif'] },
-        colors: { ink: '#0a1228', bluebrand: '#b8924a', skysoft: '#f5f7fa', blue: {50:'#f1f4fa',100:'#e3e8f3',200:'#c9d3ea',300:'#9fb0d4',400:'#6f86b8',500:'#40578f',600:'#1d2f66',700:'#14204a',800:'#0f1938',900:'#0a1228'} },
-        boxShadow: { soft: '0 18px 60px rgba(28, 72, 140, .10)' }
-      }}
+      theme: {
+        extend: {
+          fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Manrope', 'sans-serif'] },
+          colors: { ink: '#0a1228', bluebrand: '#b8924a', skysoft: '#f5f7fa', blue: { 50: '#f1f4fa', 100: '#e3e8f3', 200: '#c9d3ea', 300: '#9fb0d4', 400: '#6f86b8', 500: '#40578f', 600: '#1d2f66', 700: '#14204a', 800: '#0f1938', 900: '#0a1228' } },
+          boxShadow: { soft: '0 18px 60px rgba(28, 72, 140, .10)' }
+        }
+      }
     };
   </script>
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+  <link rel="stylesheet"
+    href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
   <link rel="stylesheet" href="assets/css/premium.css">
 </head>
+
 <body class="bg-white text-slate-700 antialiased">
-<div class="page-glow" aria-hidden="true"></div>
-<header class="fixed inset-x-0 top-0 z-50 border-b border-blue-100/70 bg-white/90 backdrop-blur-xl">
-  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
-    <a href="index.html" class="flex items-center gap-3" aria-label="Tejal Ugale home">
-      <span class="brand-mark">TU</span>
-      <span class="font-display text-base font-extrabold tracking-tight text-ink">Tejal Ugale<span class="text-bluebrand">.</span></span>
-    </a>
-    <button id="menu-toggle" class="rounded-xl border border-slate-200 p-2 text-ink md:hidden" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <div id="nav-links" class="nav-links hidden md:flex md:items-center md:gap-6">
-      <a href="index.html#about" class="nav-link">About</a>
-      <a href="index.html#skills" class="nav-link">Skills</a>
-      <a href="index.html#projects" class="nav-link">Projects</a>
-      <a href="index.html#contact" class="nav-link">Contact</a>
-      <a href="files/tejal-ugale.pdf" download class="button-primary nav-resume">Download CV <span aria-hidden="true"><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-    </div>
-  </nav>
-</header>
-<main>
-<section id="top"
-  class="hero-section relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-36 md:grid-cols-[1.2fr_.8fr] md:pb-28 md:pt-44 lg:px-8">
-  <div data-aos="fade-up" data-aos-duration="800">
-    <div
-      class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm">
-      <span class="status-dot"></span> Full Stack Developer · PHP &amp; .NET
-    </div>
-    <p class="mt-7 text-sm font-bold uppercase tracking-[.22em] text-bluebrand">Hello, I'm Tejal</p>
-    <h1
-      class="mt-4 max-w-2xl font-display text-4xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-      Crafting dependable software with <span class="gradient-text">clarity and care.</span></h1>
-    <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">I'm a Full Stack Developer at <strong class="font-semibold text-ink">Kumarinfotech</strong>, building dynamic, database-driven web applications with a strong focus on PHP and MySQL — alongside ASP.NET and SQL Server — from e-commerce and content platforms to role-based business systems.</p>
-    <div class="mt-8 flex flex-wrap gap-3">
-      <a href="#projects" class="button-primary">Explore my work <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-      <a href="#contact" class="button-secondary">Let's connect</a>
-    </div>
-    <div class="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-slate-500">
-  <span class="inline-flex items-center gap-2"><span class="mini-icon"><i class="fi"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></i></span> PHP &amp; MySQL</span>
-      <span class="inline-flex items-center gap-2"><span class="mini-icon"><i class="fi fi-rr-database"></i></span> MySQL &amp; SQL Server</span>
-      <span class="inline-flex items-center gap-2"><span class="mini-icon"><i class="fi fi-rr-settings"></i></span> C# &amp; ASP.NET</span>
-    </div>
-  </div>
-  <div class="hero-visual" data-aos="fade-left" data-aos-duration="900" data-aos-delay="120"
-    aria-label="Developer profile card">
-    <div class="orbit orbit-one"></div>
-    <div class="orbit orbit-two"></div>
-    <div class="hero-card">
-      <div class="flex items-center justify-between">
-        <div class="flex gap-1.5"><span class="window-dot bg-rose-300"></span><span
-            class="window-dot bg-amber-300"></span><span class="window-dot bg-emerald-300"></span></div><span
-          class="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">Developer profile</span>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-blue-100/70 bg-white/90 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="index.html" class="flex items-center gap-3" aria-label="Tejal Ugale home">
+        <span class="brand-mark">TU</span>
+        <span class="font-display text-base font-extrabold tracking-tight text-ink">Tejal Ugale<span
+            class="text-bluebrand">.</span></span>
+      </a>
+      <button id="menu-toggle" class="rounded-xl border border-slate-200 p-2 text-ink md:hidden" aria-expanded="false"
+        aria-controls="nav-links" aria-label="Toggle navigation">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+      <div id="nav-links" class="nav-links hidden md:flex md:items-center md:gap-6">
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="index.html#skills" class="nav-link">Skills</a>
+        <a href="index.html#projects" class="nav-link">Projects</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+        <a href="files/tejal-ugale.pdf" download class="button-primary nav-resume">Download CV <span
+            aria-hidden="true"><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
       </div>
-      <div
-        class="mt-8 flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-blue-600 to-sky-400 font-display text-2xl font-extrabold text-white shadow-lg shadow-blue-200">
-        TU</div>
-      <h2 class="mt-5 font-display text-2xl font-extrabold text-ink">Tejal Ugale</h2>
-      <p class="mt-1 text-slate-500">Full Stack Developer · Kumarinfotech</p>
-      <div class="mt-7 space-y-3">
-        <div class="code-line"><span class="code-key">focus</span><span class="code-eq">=</span><span>"Web application
-            development"</span></div>
-        <div class="code-line"><span class="code-key">database</span><span class="code-eq">=</span><span>"MySQL · SQL Server"</span></div>
-        <div class="code-line"><span class="code-key">operations</span><span class="code-eq">=</span><span>"Deployment &amp; server config"</span></div>
+    </nav>
+  </header>
+  <main>
+    <section id="top"
+      class="hero-section relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-36 md:grid-cols-[1.2fr_.8fr] md:pb-28 md:pt-44 lg:px-8">
+      <div data-aos="fade-up" data-aos-duration="800">
+        <div
+          class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-blue-700 shadow-sm">
+          <span class="status-dot"></span> Full Stack Developer · PHP &amp; .NET
+        </div>
+        <p class="mt-7 text-sm font-bold uppercase tracking-[.22em] text-bluebrand">Hello, I'm Tejal</p>
+        <h1
+          class="mt-4 max-w-2xl font-display text-4xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+          Crafting dependable software with <span class="gradient-text">clarity and care.</span></h1>
+        <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">I'm a Full Stack Developer at <strong
+            class="font-semibold text-ink">Kumarinfotech</strong>, building dynamic, database-driven web applications
+          with a strong focus on PHP and MySQL — alongside ASP.NET and SQL Server — from e-commerce and content
+          platforms to role-based business systems.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#projects" class="button-primary">Explore my work <span><i
+                class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+          <a href="#contact" class="button-secondary">Let's connect</a>
+        </div>
+        <div class="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-slate-500">
+          <span class="inline-flex items-center gap-2"><span class="mini-icon"><i class="fi"><svg viewBox="0 0 24 24"
+                  width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
+                </svg></i></span> PHP &amp; MySQL</span>
+          <span class="inline-flex items-center gap-2"><span class="mini-icon"><i class="fi fi-rr-database"></i></span>
+            MySQL &amp; SQL Server</span>
+          <span class="inline-flex items-center gap-2"><span class="mini-icon"><i class="fi fi-rr-settings"></i></span>
+            C# &amp; ASP.NET</span>
+        </div>
       </div>
-      <div class="mt-7 flex flex-wrap gap-2"><span class="skill-chip">PHP</span><span class="skill-chip">MySQL</span><span class="skill-chip">C#</span><span class="skill-chip">ASP.NET</span></div>
-    </div>
-    <div class="floating-tag floating-tag-top"><span class="tag-spark"><i class="fi fi-rr-star"></i></span> Practical solutions, real workflows
-    </div>
-    <div class="floating-tag floating-tag-bottom"><span class="tag-check"><i class="fi fi-rr-check"></i></span> Responsive by design</div>
-  </div>
-</section>
-
-<section id="about" class="section-wrap">
-  <div class="section-kicker" data-aos="fade-right">About me</div>
-  <div class="section-heading-row" data-aos="fade-up">
-    <h2 class="section-title">From requirements to <span class="gradient-text">reliable applications.</span></h2>
-    <p class="section-intro">I build software that is dependable in production and easy to use — combining backend logic, database design, payment and email integrations, and responsive interfaces.</p>
-  </div>
-  <div class="about-grid">
-    <div class="about-copy" data-aos="fade-up">
-      <p>I'm a Full Stack Developer at Kumarinfotech with hands-on experience building dynamic, database-driven web applications, with a strong focus on PHP and MySQL. I've built an e-commerce website and a content platform with Razorpay payments, user accounts, and responsive layouts, and I also work with ASP.NET, SQL Server, and Brevo email integrations.</p>
-      <p>I grew from a development intern to a full-time developer at Kumarinfotech, and I carry that hands-on discipline into every application — delivering dependable software from requirements through release.</p>
-      <a class="text-link" href="#contact">Interested in working together? <span>Let's talk <i class="fi fi-rr-arrow-small-right"></i></span></a>
-    </div>
-    <div class="education-card" data-aos="fade-left" data-aos-duration="750">
-      <div class="education-icon"><i class="fi fi-rr-graduation-cap"></i></div>
-      <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-600">Education</p>
-      <h3 class="mt-2 font-display text-xl font-extrabold text-ink">B.Sc. Information Technology</h3>
-      <p class="mt-1 text-slate-500">University of Mumbai · 2022–25</p>
-      <div class="mt-5 border-t border-blue-100 pt-4 text-sm text-slate-500">HSC · University of Mumbai · 2021–22<br>A strong academic foundation in software development, information systems, and web technologies.</div>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="section-wrap">
-  <div class="section-kicker" data-aos="fade-right">Technical expertise</div>
-  <h2 class="section-title" data-aos="fade-up">Tools I use to <span class="gradient-text">build and deliver.</span></h2>
-  <p class="section-intro mt-4 max-w-2xl" data-aos="fade-up">A focused toolkit across PHP and .NET development, relational databases, responsive interfaces, integrations, and deployment support.</p>
-  <div class="skills-grid">
-    <article class="skill-card" data-aos="fade-up">
-      <div class="skill-card-icon blue-icon"><i class="fi"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></i></div>
-      <h3>Backend</h3>
-      <p>PHP and MySQL at the core, with C# and ASP.NET Web Forms for structured, maintainable server-side applications.</p>
-      <div class="skill-tags"><span>PHP</span><span>MySQL</span><span>C#</span><span>ASP.NET Web Forms</span></div>
-    </article>
-    <article class="skill-card" data-aos="fade-up" data-aos-delay="70">
-      <div class="skill-card-icon violet-icon"><i class="fi fi-rr-database"></i></div>
-      <h3>Database</h3>
-      <p>MySQL and SQL Server, with stored procedures and relational design for reliable, well-organised data.</p>
-      <div class="skill-tags"><span>MySQL</span><span>SQL Server</span><span>Stored Procedures</span></div>
-    </article>
-    <article class="skill-card" data-aos="fade-up" data-aos-delay="140">
-      <div class="skill-card-icon cyan-icon"><i class="fi fi-rr-browser"></i></div>
-      <h3>Frontend</h3>
-      <p>HTML, CSS, JavaScript, jQuery, Bootstrap, and Tailwind CSS for clean, responsive interfaces.</p>
-      <div class="skill-tags"><span>JavaScript</span><span>jQuery</span><span>Tailwind</span></div>
-    </article>
-    <article class="skill-card" data-aos="fade-up" data-aos-delay="210">
-      <div class="skill-card-icon amber-icon"><i class="fi fi-rr-settings"></i></div>
-      <h3>Tools &amp; Operations</h3>
-      <p>Razorpay and Brevo integrations, Git &amp; GitHub, Visual Studio Code, Visual Studio, SSMS, plus application deployment and server configuration.</p>
-      <div class="skill-tags"><span>Git</span><span>Razorpay</span><span>Brevo</span><span>Deployment</span></div>
-    </article>
-  </div>
-</section>
-
-<section id="experience" class="section-wrap">
-  <div class="section-kicker" data-aos="fade-right">Experience</div>
-  <h2 class="section-title" data-aos="fade-up">Development experience &amp; <span class="gradient-text">hands-on
-      learning.</span></h2>
-  <div class="experience-card mt-8" data-aos="fade-up" data-aos-duration="750">
-    <div class="experience-marker"><span></span></div>
-    <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
-      <div>
-        <p class="text-sm font-bold text-blue-600">Professional Experience</p>
-        <h3 class="mt-1 font-display text-2xl font-extrabold text-ink">Full Stack Developer</h3>
-        <p class="mt-1 text-slate-500">Kumarinfotech</p>
+      <div class="hero-visual" data-aos="fade-left" data-aos-duration="900" data-aos-delay="120"
+        aria-label="Developer profile card">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-card">
+          <div class="flex items-center justify-between">
+            <div class="flex gap-1.5"><span class="window-dot bg-rose-300"></span><span
+                class="window-dot bg-amber-300"></span><span class="window-dot bg-emerald-300"></span></div><span
+              class="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">Developer profile</span>
+          </div>
+          <div
+            class="mt-8 flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-blue-600 to-sky-400 font-display text-2xl font-extrabold text-white shadow-lg shadow-blue-200">
+            TU</div>
+          <h2 class="mt-5 font-display text-2xl font-extrabold text-ink">Tejal Ugale</h2>
+          <p class="mt-1 text-slate-500">Full Stack Developer · Kumarinfotech</p>
+          <div class="mt-7 space-y-3">
+            <div class="code-line"><span class="code-key">focus</span><span class="code-eq">=</span><span
+                style="color:black">"Web application
+                development"</span></div>
+            <div class="code-line"><span class="code-key">database</span><span class="code-eq">=</span><span
+                style="color:black">"MySQL · SQL Server"</span></div>
+            <div class="code-line"><span class="code-key">operations</span><span class="code-eq">=</span><span
+                style="color:black">"Deployment &amp; server config"</span></div>
+          </div>
+          <div class="mt-7 flex flex-wrap gap-2"><span class="skill-chip">PHP</span><span
+              class="skill-chip">MySQL</span><span class="skill-chip">C#</span><span class="skill-chip">ASP.NET</span>
+          </div>
+        </div>
+        <div class="floating-tag floating-tag-top"><span class="tag-spark"><i class="fi fi-rr-star"></i></span>
+          Practical solutions, real workflows
+        </div>
+        <div class="floating-tag floating-tag-bottom"><span class="tag-check"><i class="fi fi-rr-check"></i></span>
+          Responsive by design</div>
       </div>
-      <span class="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-700">Dec 2025 – Present</span>
-    </div>
-    <ul class="mt-6 space-y-3 text-slate-600">
-      <li class="bullet-item">Build and maintain dynamic web applications using PHP and MySQL, from requirements through release.</li>
-      <li class="bullet-item">Develop and integrate payment, email, and user-account features across e-commerce and content platforms.</li>
-      <li class="bullet-item">Write optimized MySQL and SQL Server queries and stored procedures for database-backed modules.</li>
-      <li class="bullet-item">Handle application deployment, configuration, and troubleshooting to keep applications stable.</li>
-      <li class="bullet-item">Deliver responsive UI improvements, testing, and continuous project updates.</li>
-    </ul>
-    <div class="mt-7 border-t border-blue-100 pt-6">
-      <p class="text-sm font-bold text-blue-600">Internship Experience</p>
-      <h4 class="mt-1 font-display text-lg font-extrabold text-ink">Development Intern · Kumarinfotech</h4>
-      <p class="mt-1 text-sm font-semibold text-slate-500">Duration: 5 months</p>
-      <p class="mt-2 text-sm leading-6 text-slate-500">Gained hands-on experience in web development fundamentals, debugging, database work, and team-based application tasks within real project workflows.</p>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="projects" class="section-wrap">
-  <div class="section-kicker" data-aos="fade-right">Selected projects</div>
-  <div class="section-heading-row" data-aos="fade-up">
-    <h2 class="section-title">Projects focused on <span class="gradient-text">practical outcomes.</span></h2>
-    <p class="section-intro">A selection of web applications spanning e-commerce, business workflows, cultural content, and social impact.</p>
-  </div>
-  <div class="projects-grid">
-    <article class="project-card" data-aos="fade-up">
-      <div class="project-top"><span class="project-number">01</span><span class="project-symbol"><i class="fi fi-rr-apps"></i></span></div>
-      <h3>CRM System</h3>
-      <p>A role-based, multi-module CRM that brings team and lecture management, intern tasks, documents, certificates, salary slips, KRAs, performance evaluations, and support tickets into one admin-managed platform, with PDF generation and Brevo-powered automated email delivery.</p>
-      <div class="project-tags"><span>ASP.NET Web Forms</span><span>C#</span><span>SQL Server</span><span>Brevo</span></div><a href="crm.html" class="project-link">Explore CRM modules <span><i class="fi fi-rr-arrow-small-right"></i></span></a>
-    </article>
-    <!-- HIDDEN: Institute Management Portal card (un-comment to show it again; page: institute-management.html)
+    <section id="about" class="section-wrap">
+      <div class="section-kicker" data-aos="fade-right">About me</div>
+      <div class="section-heading-row" data-aos="fade-up">
+        <h2 class="section-title">From requirements to <span class="gradient-text">reliable applications.</span></h2>
+        <p class="section-intro">I build software that is dependable in production and easy to use — combining backend
+          logic, database design, payment and email integrations, and responsive interfaces.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy" data-aos="fade-up">
+          <p>I'm a Full Stack Developer at Kumarinfotech with hands-on experience building dynamic, database-driven web
+            applications, with a strong focus on PHP and MySQL. I've built an e-commerce website and a content platform
+            with Razorpay payments, user accounts, and responsive layouts, and I also work with ASP.NET, SQL Server, and
+            Brevo email integrations.</p>
+          <p>I grew from a development intern to a full-time developer at Kumarinfotech, and I carry that hands-on
+            discipline into every application — delivering dependable software from requirements through release.</p>
+          <a class="text-link" href="#contact">Interested in working together? <span>Let's talk <i
+                class="fi fi-rr-arrow-small-right"></i></span></a>
+        </div>
+        <div class="education-card" data-aos="fade-left" data-aos-duration="750">
+          <div class="education-icon"><i class="fi fi-rr-graduation-cap"></i></div>
+          <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-600">Education</p>
+          <h3 class="mt-2 font-display text-xl font-extrabold text-ink">B.Sc. Information Technology</h3>
+          <p class="mt-1 text-slate-500">University of Mumbai · 2022–25</p>
+          <div class="mt-5 border-t border-blue-100 pt-4 text-sm text-slate-500">HSC · University of Mumbai ·
+            2021–22<br>A strong academic foundation in software development, information systems, and web technologies.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-wrap">
+      <div class="section-kicker" data-aos="fade-right">Technical expertise</div>
+      <h2 class="section-title" data-aos="fade-up">Tools I use to <span class="gradient-text">build and deliver.</span>
+      </h2>
+      <p class="section-intro mt-4 max-w-2xl" data-aos="fade-up">A focused toolkit across PHP and .NET development,
+        relational databases, responsive interfaces, integrations, and deployment support.</p>
+      <div class="skills-grid">
+        <article class="skill-card" data-aos="fade-up">
+          <div class="skill-card-icon blue-icon"><i class="fi"><svg viewBox="0 0 24 24" width="1em" height="1em"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
+              </svg></i></div>
+          <h3>Backend</h3>
+          <p>PHP and MySQL at the core, with C# and ASP.NET Web Forms for structured, maintainable server-side
+            applications.</p>
+          <div class="skill-tags"><span>PHP</span><span>MySQL</span><span>C#</span><span>ASP.NET Web Forms</span></div>
+        </article>
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="70">
+          <div class="skill-card-icon violet-icon"><i class="fi fi-rr-database"></i></div>
+          <h3>Database</h3>
+          <p>MySQL and SQL Server, with stored procedures and relational design for reliable, well-organised data.</p>
+          <div class="skill-tags"><span>MySQL</span><span>SQL Server</span><span>Stored Procedures</span></div>
+        </article>
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="140">
+          <div class="skill-card-icon cyan-icon"><i class="fi fi-rr-browser"></i></div>
+          <h3>Frontend</h3>
+          <p>HTML, CSS, JavaScript, jQuery, Bootstrap, and Tailwind CSS for clean, responsive interfaces.</p>
+          <div class="skill-tags"><span>JavaScript</span><span>jQuery</span><span>Tailwind</span></div>
+        </article>
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="210">
+          <div class="skill-card-icon amber-icon"><i class="fi fi-rr-settings"></i></div>
+          <h3>Tools &amp; Operations</h3>
+          <p>Razorpay and Brevo integrations, Git &amp; GitHub, Visual Studio Code, Visual Studio, SSMS, plus
+            application deployment and server configuration.</p>
+          <div class="skill-tags"><span>Git</span><span>Razorpay</span><span>Brevo</span><span>Deployment</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section-wrap">
+      <div class="section-kicker" data-aos="fade-right">Experience</div>
+      <h2 class="section-title" data-aos="fade-up">Development experience &amp; <span class="gradient-text">hands-on
+          learning.</span></h2>
+      <div class="experience-card mt-8" data-aos="fade-up" data-aos-duration="750">
+        <div class="experience-marker"><span></span></div>
+        <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
+          <div>
+            <p class="text-sm font-bold text-blue-600">Professional Experience</p>
+            <h3 class="mt-1 font-display text-2xl font-extrabold text-ink">Full Stack Developer</h3>
+            <p class="mt-1 text-slate-500">Kumarinfotech</p>
+          </div>
+          <span class="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-700">Dec
+            2025 – Present</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-slate-600">
+          <li class="bullet-item">Build and maintain dynamic web applications using PHP and MySQL, from requirements
+            through release.</li>
+          <li class="bullet-item">Develop and integrate payment, email, and user-account features across e-commerce and
+            content platforms.</li>
+          <li class="bullet-item">Write optimized MySQL and SQL Server queries and stored procedures for database-backed
+            modules.</li>
+          <li class="bullet-item">Handle application deployment, configuration, and troubleshooting to keep applications
+            stable.</li>
+          <li class="bullet-item">Deliver responsive UI improvements, testing, and continuous project updates.</li>
+        </ul>
+        <div class="mt-7 border-t border-blue-100 pt-6">
+          <p class="text-sm font-bold text-blue-600">Internship Experience</p>
+          <h4 class="mt-1 font-display text-lg font-extrabold text-ink">Development Intern · Kumarinfotech</h4>
+          <p class="mt-1 text-sm font-semibold text-slate-500">Duration: 5 months</p>
+          <p class="mt-2 text-sm leading-6 text-slate-500">Gained hands-on experience in web development fundamentals,
+            debugging, database work, and team-based application tasks within real project workflows.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-wrap">
+      <div class="section-kicker" data-aos="fade-right">Selected projects</div>
+      <div class="section-heading-row" data-aos="fade-up">
+        <h2 class="section-title">Projects focused on <span class="gradient-text">practical outcomes.</span></h2>
+        <p class="section-intro">A selection of web applications spanning e-commerce, business workflows, cultural
+          content, and social impact.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-top"><span class="project-number">01</span><span class="project-symbol"><i
+                class="fi fi-rr-apps"></i></span></div>
+          <h3>CRM System</h3>
+          <p>A role-based, multi-module CRM that brings team and lecture management, intern tasks, documents,
+            certificates, salary slips, KRAs, performance evaluations, and support tickets into one admin-managed
+            platform, with PDF generation and Brevo-powered automated email delivery.</p>
+          <div class="project-tags"><span>ASP.NET Web Forms</span><span>C#</span><span>SQL
+              Server</span><span>Brevo</span></div><a href="crm.html" class="project-link">Explore CRM modules <span><i
+                class="fi fi-rr-arrow-small-right"></i></span></a>
+        </article>
+        <!-- HIDDEN: Institute Management Portal card (un-comment to show it again; page: institute-management.html)
     <article class="project-card" data-aos="fade-up" data-aos-delay="50">
       <div class="project-top"><span class="project-number">02</span><span class="project-symbol"><i class="fi fi-rr-building"></i></span></div>
       <h3>Institute Management Portal</h3>
@@ -201,110 +259,148 @@
       <div class="project-tags"><span>ASP.NET Core MVC</span><span>Role-based access</span><span>Multi-tenant</span></div><a href="institute-management.html" class="project-link">Explore project <span><i class="fi fi-rr-arrow-small-right"></i></span></a>
     </article>
     -->
-    <article class="project-card" data-aos="fade-up" data-aos-delay="50">
-      <div class="project-top"><span class="project-number">02</span><span class="project-symbol"><i class="fi fi-rr-shopping-cart"></i></span></div>
-      <h3>Darren &amp; Co. Ecommerce Website</h3>
-      <p>A fully dynamic e-commerce website with product catalogue, categories, cart, and checkout, managed through an admin panel — with admin-controlled product, order, and customer management on MySQL-backed data and a responsive, mobile-friendly layout.</p>
-      <div class="project-tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Tailwind CSS</span></div>
-    </article>
-     <article class="project-card" data-aos="fade-up" data-aos-delay="150">
-      <div class="project-top"><span class="project-number">04</span><span class="project-symbol"><i class="fi fi-rr-music-alt"></i></span></div>
-      <h3>Kalasadan Platform</h3>
-      <p>A PHP and MySQL content platform offering audio and video Sahitya with free previews and paid access, Razorpay-powered payments, user accounts, and online show-ticket booking.</p>
-      <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Razorpay</span></div><a href="kalasadan.html" class="project-link">Explore project <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-    </article>
-    <!-- TODO: put the live Grow Aai Foundation URL in the href below (replace #) -->
-     <article class="project-card" data-aos="fade-up" data-aos-delay="100">
-      <div class="project-top"><span class="project-number">07</span><span class="project-symbol"><i class="fi fi-rr-hand-holding-heart"></i></span></div>
-      <h3>GROW AAI Foundation</h3>
-      <p>An NGO website with online Razorpay donations, donation tracking, volunteer applications, 80G and volunteer certificates by email, and an admin panel for the whole team.</p>
-      <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Razorpay</span></div><a href="grow-aai-foundation.html" class="project-link">Explore project <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-    </article>
-    <article class="project-card" data-aos="fade-up">
-      <div class="project-top"><span class="project-number">05</span><span class="project-symbol"><i class="fi fi-rr-cloud"></i></span></div>
-      <h3>CloudSynq</h3>
-      <p>A responsive, user-focused web application built with maintainable features and a clean interface that gives visitors a clear, seamless experience.</p>
-      <div class="project-tags"><span>Web development</span><span>Responsive UI</span><span>ASP.NET</span></div><a href="https://cloudsynq.com/" class="project-link" target="_blank" rel="noreferrer">View project <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-    </article>
-    <article class="project-card" data-aos="fade-up" data-aos-delay="50">
-      <div class="project-top"><span class="project-number">06</span><span class="project-symbol"><i class="fi fi-rr-heart"></i></span></div>
-      <h3>Sangaarv Foundation</h3>
-      <p>A purposeful NGO website that communicates the foundation's mission clearly and guides visitors toward meaningful ways to get involved.</p>
-      <div class="project-tags"><span>Web development</span><span>Tailwind CSS</span></div><a href="https://sangaarvfoundation.org/" class="project-link" target="_blank" rel="noreferrer">View project <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-    </article>
-    <article class="project-card" data-aos="fade-up" data-aos-delay="100">
-      <div class="project-top"><span class="project-number">07</span><span class="project-symbol"><i class="fi fi-rr-home"></i></span></div>
-      <h3>MDS Interior</h3>
-      <p>A refined interior design website presenting residential and commercial projects through an elegant, modern layout that works seamlessly across devices.</p>
-      <div class="project-tags"><span>HTML &amp; CSS</span><span>Tailwind CSS</span><span>Responsive UI</span></div><a href="https://mdsinterior.com/" class="project-link" target="_blank" rel="noreferrer">View project <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-    </article>
-  </div>
-</section>
-
-<section class="section-wrap">
-  <div class="cta-panel" data-aos="zoom-in">
-    <div class="cta-orb" aria-hidden="true"></div>
-    <p class="text-sm font-bold uppercase tracking-[.18em] text-blue-200">Let's collaborate</p>
-    <h2 class="mt-3 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">Let's build something
-      exceptional together.</h2>
-    <p class="mt-4 max-w-xl leading-7 text-blue-100">Whether it's a development opportunity, a collaboration, or a project idea, I'd be glad to hear from you.</p>
-    <a href="#contact"
-      class="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 font-bold text-blue-700 transition hover:-translate-y-0.5 hover:bg-blue-50">Contact
-      me <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
-  </div>
-</section>
-
-<section id="contact" class="section-wrap">
-  <div class="section-kicker" data-aos="fade-right">Contact</div>
-  <div class="section-heading-row" data-aos="fade-up">
-    <h2 class="section-title">Let's start a <span class="gradient-text">conversation.</span></h2>
-    <p class="section-intro">Have a project or opportunity in mind? Reach out and let's talk.</p>
-  </div>
-  <div class="contact-grid">
-    <div class="contact-card" data-aos="fade-up"><span class="contact-icon"><i class="fi fi-rr-envelope"></i></span>
-      <div>
-        <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Email</p><a href="mailto:ugaletejal26@gmail.com" class="contact-value">ugaletejal26@gmail.com</a>
+        <article class="project-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="project-top"><span class="project-number">02</span><span class="project-symbol"><i
+                class="fi fi-rr-shopping-cart"></i></span></div>
+          <h3>Darren &amp; Co. Ecommerce Website</h3>
+          <p>A fully dynamic e-commerce website with product catalogue, categories, cart, and checkout, managed through
+            an admin panel — with admin-controlled product, order, and customer management on MySQL-backed data and a
+            responsive, mobile-friendly layout.</p>
+          <div class="project-tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Tailwind CSS</span>
+          </div>
+          <a
+            href="darren-&-co.html" class="project-link">Explore project <span><i
+                class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+        </article>
+        <article class="project-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="project-top"><span class="project-number">04</span><span class="project-symbol"><i
+                class="fi fi-rr-music-alt"></i></span></div>
+          <h3>Kalasadan Platform</h3>
+          <p>A PHP and MySQL content platform offering audio and video Sahitya with free previews and paid access,
+            Razorpay-powered payments, user accounts, and online show-ticket booking.</p>
+          <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Razorpay</span></div><a
+            href="kalasadan.html" class="project-link">Explore project <span><i
+                class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+        </article>
+        <!-- TODO: put the live Grow Aai Foundation URL in the href below (replace #) -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-top"><span class="project-number">07</span><span class="project-symbol"><i
+                class="fi fi-rr-hand-holding-heart"></i></span></div>
+          <h3>GROW AAI Foundation</h3>
+          <p>An NGO website with online Razorpay donations, donation tracking, volunteer applications, 80G and volunteer
+            certificates by email, and an admin panel for the whole team.</p>
+          <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Razorpay</span></div><a
+            href="grow-aai-foundation.html" class="project-link">Explore project <span><i
+                class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+        </article>
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-top"><span class="project-number">05</span><span class="project-symbol"><i
+                class="fi fi-rr-cloud"></i></span></div>
+          <h3>CloudSynq</h3>
+          <p>A responsive, user-focused web application built with maintainable features and a clean interface that
+            gives visitors a clear, seamless experience.</p>
+          <div class="project-tags"><span>Web development</span><span>Responsive UI</span><span>ASP.NET</span></div><a
+            href="https://cloudsynq.com/" class="project-link" target="_blank" rel="noreferrer">View project <span><i
+                class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+        </article>
+        <article class="project-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="project-top"><span class="project-number">06</span><span class="project-symbol"><i
+                class="fi fi-rr-heart"></i></span></div>
+          <h3>Sangaarv Foundation</h3>
+          <p>A purposeful NGO website that communicates the foundation's mission clearly and guides visitors toward
+            meaningful ways to get involved.</p>
+          <div class="project-tags"><span>Web development</span><span>Tailwind CSS</span></div><a
+            href="https://sangaarvfoundation.org/" class="project-link" target="_blank" rel="noreferrer">View project
+            <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+        </article>
+        <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-top"><span class="project-number">07</span><span class="project-symbol"><i
+                class="fi fi-rr-home"></i></span></div>
+          <h3>MDS Interior</h3>
+          <p>A refined interior design website presenting residential and commercial projects through an elegant, modern
+            layout that works seamlessly across devices.</p>
+          <div class="project-tags"><span>HTML &amp; CSS</span><span>Tailwind CSS</span><span>Responsive UI</span></div>
+          <a href="https://mdsinterior.com/" class="project-link" target="_blank" rel="noreferrer">View project <span><i
+                class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
+        </article>
       </div>
-    </div>
-    <div class="contact-card" data-aos="fade-up" data-aos-delay="70"><span class="contact-icon"><i class="fi fi-rr-phone-call"></i></span>
-      <div>
-        <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Phone</p><a href="tel:+919422992591" class="contact-value">+91 94229 92591</a>
+    </section>
+
+    <section class="section-wrap">
+      <div class="cta-panel" data-aos="zoom-in">
+        <div class="cta-orb" aria-hidden="true"></div>
+        <p class="text-sm font-bold uppercase tracking-[.18em] text-blue-200">Let's collaborate</p>
+        <h2 class="mt-3 max-w-2xl font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">Let's build
+          something
+          exceptional together.</h2>
+        <p class="mt-4 max-w-xl leading-7 text-blue-100">Whether it's a development opportunity, a collaboration, or a
+          project idea, I'd be glad to hear from you.</p>
+        <a href="#contact"
+          class="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 font-bold text-blue-700 transition hover:-translate-y-0.5 hover:bg-blue-50">Contact
+          me <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a>
       </div>
-    </div>
-    <!-- <div class="contact-card" data-aos="fade-up" data-aos-delay="140"><span class="contact-icon"><i class="fi fi-rr-briefcase"></i></span>
+    </section>
+
+    <section id="contact" class="section-wrap">
+      <div class="section-kicker" data-aos="fade-right">Contact</div>
+      <div class="section-heading-row" data-aos="fade-up">
+        <h2 class="section-title">Let's start a <span class="gradient-text">conversation.</span></h2>
+        <p class="section-intro">Have a project or opportunity in mind? Reach out and let's talk.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card" data-aos="fade-up"><span class="contact-icon"><i class="fi fi-rr-envelope"></i></span>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Email</p><a
+              href="mailto:ugaletejal26@gmail.com" class="contact-value">ugaletejal26@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="70"><span class="contact-icon"><i
+              class="fi fi-rr-phone-call"></i></span>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Phone</p><a href="tel:+919422992591"
+              class="contact-value">+91 94229 92591</a>
+          </div>
+        </div>
+        <!-- <div class="contact-card" data-aos="fade-up" data-aos-delay="140"><span class="contact-icon"><i class="fi fi-rr-briefcase"></i></span>
       <div>
         <p class="text-xs font-bold uppercase tracking-widest text-slate-400">LinkedIn</p><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="contact-value">YOUR_LINKEDIN_URL</a>
       </div>
     </div> -->
-    <div class="contact-card" data-aos="fade-up" data-aos-delay="210"><span class="contact-icon"><i class="fi"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></i></span>
+        <!-- <div class="contact-card" data-aos="fade-up" data-aos-delay="210"><span class="contact-icon"><i class="fi"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></i></span>
       <div>
         <p class="text-xs font-bold uppercase tracking-widest text-slate-400">GitHub</p><a href="https://ugaletejal2610.github.io" target="_blank" rel="noreferrer" class="contact-value">https://ugaletejal2610.github.io</a>
       </div>
-    </div>
-    <div class="contact-card" data-aos="fade-up" data-aos-delay="280"><span class="contact-icon"><i class="fi fi-rr-marker"></i></span>
-      <div>
-        <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Address</p><p class="contact-value" style="border-bottom:0!important">At Kasara</p>
+    </div> -->
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="280"><span class="contact-icon"><i
+              class="fi fi-rr-marker"></i></span>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Address</p>
+            <p class="contact-value" style="border-bottom:0!important">At Kasara, Maharashtra India</p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-7 flex flex-wrap gap-3" data-aos="fade-up"><a
+          href="mailto:ugaletejal26@gmail.com?subject=Portfolio%20enquiry" class="button-primary">Email me
+          <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a><a href="files/tejal-ugale.pdf" download
+          class="button-secondary">Download resume <i class="fi fi-rr-arrow-small-down"></i></a>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-slate-100 bg-white/80">
+    <div
+      class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-7 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <p>© <span id="year">2026</span> Tejal Ugale.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="index.html" class="font-semibold hover:text-blue-700">Portfolio</a>
+        <a href="kalasadan.html" class="font-semibold hover:text-blue-700">Kalasadan</a>
+        <a href="crm.html" class="font-semibold hover:text-blue-700">CRM Product</a>
+        <a href="#top" class="font-semibold text-blue-700 hover:text-blue-900">Back to top <i
+            class="fi fi-rr-arrow-small-up"></i></a>
       </div>
     </div>
-  </div>
-  <div class="mt-7 flex flex-wrap gap-3" data-aos="fade-up"><a
-      href="mailto:ugaletejal26@gmail.com?subject=Portfolio%20enquiry" class="button-primary">Email me
-      <span><i class="fi fi-rr-arrow-small-right ic-ne"></i></span></a><a href="files/tejal-ugale.pdf" download class="button-secondary">Download resume <i class="fi fi-rr-arrow-small-down"></i></a>
-  </div>
-</section>
-</main>
-<footer class="border-t border-slate-100 bg-white/80">
-  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-7 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between lg:px-8">
-    <p>© <span id="year">2026</span> Tejal Ugale.</p>
-    <div class="flex flex-wrap gap-4">
-      <a href="index.html" class="font-semibold hover:text-blue-700">Portfolio</a>
-      <a href="kalasadan.html" class="font-semibold hover:text-blue-700">Kalasadan</a>
-      <a href="crm.html" class="font-semibold hover:text-blue-700">CRM Product</a>
-      <a href="#top" class="font-semibold text-blue-700 hover:text-blue-900">Back to top <i class="fi fi-rr-arrow-small-up"></i></a>
-    </div>
-  </div>
-</footer>
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script src="assets/js/script.js"></script>
+  </footer>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/script.js"></script>
 </body>
+
 </html>
